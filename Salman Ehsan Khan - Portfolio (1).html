@@ -1,0 +1,956 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammad Salman Ehsan Khan | Accounting &amp; Finance Professional</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              950: '#0a0f1d',
+              900: '#0f172a',
+              800: '#1e293b',
+              700: '#1e3a8a',
+            },
+            accent: {
+              teal: '#0d9488',
+              gold: '#d97706',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+    }
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    /* Subtle grid background for hero */
+    .hero-grid {
+      background-image: linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+                        linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+      background-size: 36px 36px;
+    }
+    /* Smooth modal transition */
+    .modal-enter {
+      animation: modalFadeIn 0.22s ease-out forwards;
+    }
+    @keyframes modalFadeIn {
+      from { opacity: 0; transform: translateY(10px) scale(0.98); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    /* Card hover lift */
+    .card-lift {
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+    .card-lift:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 18px 35px -12px rgba(15, 23, 42, 0.14);
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased selection:bg-teal-600 selection:text-white">
+
+  <!-- ===================== NAVIGATION BAR ===================== -->
+  <header class="sticky top-0 z-40 w-full bg-navy-900/95 backdrop-blur-md border-b border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20">
+        <!-- Brand / Monogram -->
+        <a href="#top" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-teal-500 to-navy-700 flex items-center justify-center text-white font-display font-bold text-lg shadow-lg ring-1 ring-white/15">
+            SE
+          </div>
+          <div class="hidden sm:block leading-tight">
+            <span class="block font-display font-bold text-white text-sm md:text-base tracking-tight group-hover:text-teal-300 transition">
+              Salman Ehsan Khan
+            </span>
+            <span class="block text-[11px] text-slate-400 font-medium">
+              Accounting &amp; Finance
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
+          <a href="#services" class="hover:text-white transition">Services</a>
+          <a href="#portfolio" class="hover:text-white transition">Portfolio Samples</a>
+          <a href="#experience" class="hover:text-white transition">Experience</a>
+          <a href="#credentials" class="hover:text-white transition">Credentials</a>
+          <a href="#contact" class="px-4 py-2.5 rounded-xl bg-teal-600 hover:bg-teal-500 text-white font-semibold shadow-sm transition">
+            Contact Me
+          </a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" aria-label="Toggle Menu" class="md:hidden p-2.5 rounded-xl text-slate-300 hover:text-white hover:bg-slate-800 transition">
+          <i class="fa-solid fa-bars text-lg"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-navy-900 border-t border-slate-800 px-4 pt-2 pb-5 space-y-1">
+      <a href="#services" class="mobile-link block px-4 py-3 rounded-xl text-slate-200 hover:bg-slate-800 hover:text-white font-medium">Services</a>
+      <a href="#portfolio" class="mobile-link block px-4 py-3 rounded-xl text-slate-200 hover:bg-slate-800 hover:text-white font-medium">Portfolio Samples</a>
+      <a href="#experience" class="mobile-link block px-4 py-3 rounded-xl text-slate-200 hover:bg-slate-800 hover:text-white font-medium">Experience</a>
+      <a href="#credentials" class="mobile-link block px-4 py-3 rounded-xl text-slate-200 hover:bg-slate-800 hover:text-white font-medium">Credentials</a>
+      <a href="#contact" class="mobile-link block mt-2 px-4 py-3 rounded-xl bg-teal-600 text-white text-center font-semibold">Contact Me</a>
+    </div>
+  </header>
+
+  <!-- ===================== HERO SECTION ===================== -->
+  <section id="top" class="relative bg-navy-900 text-white overflow-hidden">
+    <!-- Subtle Gradient Glows & Grid -->
+    <div class="absolute inset-0 hero-grid pointer-events-none"></div>
+    <div class="absolute -top-24 -right-24 w-96 h-96 bg-teal-500/15 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute bottom-0 -left-24 w-80 h-80 bg-blue-700/20 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-20 md:pt-24 md:pb-28">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <!-- Left Copy -->
+        <div class="lg:col-span-8">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-teal-300 text-xs sm:text-sm font-medium mb-6">
+            <span class="w-2 h-2 rounded-full bg-teal-400 animate-pulse"></span>
+            Available for Remote &amp; Freelance Projects Worldwide
+          </div>
+
+          <h1 class="font-display text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.12] text-white">
+            Muhammad Salman<br class="hidden sm:inline" />
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-teal-300 via-sky-200 to-amber-300">
+              Ehsan Khan
+            </span>
+          </h1>
+
+          <p class="mt-4 text-lg sm:text-xl font-semibold text-slate-200">
+            Accounting &amp; Finance Professional &nbsp;|&nbsp; Financial Analyst, IFRS &amp; Reconciliation Specialist
+          </p>
+
+          <p class="mt-5 text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">
+            MBA &nbsp;&bull;&nbsp; ACCA Finalist (10/13 papers cleared) &nbsp;&bull;&nbsp; 7+ years of cross-sector experience across healthcare, manufacturing, trading, and international VAT consultancy. I turn complex financial data into clear, audit-ready reports and compliant tax filings.
+          </p>
+
+          <!-- CTA Buttons -->
+          <div class="mt-8 flex flex-col sm:flex-row gap-4">
+            <a href="#portfolio" class="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-xl bg-teal-600 hover:bg-teal-500 text-white font-semibold shadow-lg shadow-teal-900/30 transition">
+              <i class="fa-solid fa-folder-open"></i>
+              View Portfolio Samples
+            </a>
+            <a href="#contact" class="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-xl bg-white/10 hover:bg-white/15 border border-white/20 text-white font-semibold transition">
+              <i class="fa-solid fa-envelope"></i>
+              Contact Me
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Visual Card (Professional Profile Summary) -->
+        <div class="lg:col-span-4">
+          <div class="rounded-2xl bg-slate-800/80 border border-slate-700/80 p-6 sm:p-7 shadow-2xl backdrop-blur">
+            <div class="flex items-center gap-4 pb-5 border-b border-slate-700">
+              <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-navy-700 to-teal-600 flex items-center justify-center text-white font-display font-bold text-2xl ring-2 ring-teal-400/30 shrink-0">
+                SK
+              </div>
+              <div>
+                <h2 class="font-display font-bold text-white text-lg">Salman Ehsan Khan</h2>
+                <p class="text-sm text-teal-300 font-medium">Lahore, Pakistan (PKT / UTC+5)</p>
+              </div>
+            </div>
+
+            <div class="mt-5 space-y-3.5 text-sm">
+              <div class="flex items-start gap-3">
+                <i class="fa-solid fa-circle-check text-teal-400 mt-0.5"></i>
+                <span class="text-slate-200"><strong class="text-white">Systems:</strong> ERPNext, SAP Business One &amp; Advanced Excel</span>
+              </div>
+              <div class="flex items-start gap-3">
+                <i class="fa-solid fa-circle-check text-teal-400 mt-0.5"></i>
+                <span class="text-slate-200"><strong class="text-white">Taxation:</strong> UAE/GCC VAT, FBR IRIS &amp; PRA</span>
+              </div>
+              <div class="flex items-start gap-3">
+                <i class="fa-solid fa-circle-check text-teal-400 mt-0.5"></i>
+                <span class="text-slate-200"><strong class="text-white">Systems:</strong> SAP Business One &amp; Advanced Excel</span>
+              </div>
+              <div class="flex items-start gap-3">
+                <i class="fa-solid fa-circle-check text-amber-400 mt-0.5"></i>
+                <span class="text-slate-200"><strong class="text-white">Qualifications:</strong> MBA &bull; 10/13 ACCA Papers</span>
+              </div>
+            </div>
+
+            <div class="mt-6 pt-5 border-t border-slate-700 flex items-center justify-between text-xs text-slate-400">
+              <span>Response Time: &lt; 24 hrs</span>
+              <span class="inline-flex items-center gap-1.5 text-teal-300 font-semibold">
+                <i class="fa-solid fa-shield-halved"></i> Audit-Ready Standards
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Stats Bar -->
+      <div class="mt-14 grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+        <div class="rounded-2xl bg-white/5 border border-white/10 p-5 text-center sm:text-left backdrop-blur-sm">
+          <div class="font-display text-2xl sm:text-3xl font-extrabold text-teal-300">7+ Years</div>
+          <div class="mt-1 text-xs sm:text-sm text-slate-300 font-medium">Hands-on Finance &amp; Accounting</div>
+        </div>
+        <div class="rounded-2xl bg-white/5 border border-white/10 p-5 text-center sm:text-left backdrop-blur-sm">
+          <div class="font-display text-2xl sm:text-3xl font-extrabold text-amber-300">MBA &amp; ACCA</div>
+          <div class="mt-1 text-xs sm:text-sm text-slate-300 font-medium">10/13 ACCA Papers Cleared</div>
+        </div>
+        <div class="rounded-2xl bg-white/5 border border-white/10 p-5 text-center sm:text-left backdrop-blur-sm">
+          <div class="font-display text-2xl sm:text-3xl font-extrabold text-sky-300">4 Industries</div>
+          <div class="mt-1 text-xs sm:text-sm text-slate-300 font-medium">Healthcare, Mfg, Trade &amp; VAT</div>
+        </div>
+        <div class="rounded-2xl bg-white/5 border border-white/10 p-5 text-center sm:text-left backdrop-blur-sm">
+          <div class="font-display text-2xl sm:text-3xl font-extrabold text-white">ERPNext &amp; SAP</div>
+          <div class="mt-1 text-xs sm:text-sm text-slate-300 font-medium">ERP Optimization &amp; Modeling</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CORE SERVICES / EXPERTISE ===================== -->
+  <section id="services" class="py-20 md:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-2xl">
+      <span class="text-xs font-bold uppercase tracking-widest text-teal-700">What I Offer</span>
+      <h2 class="mt-2 font-display text-3xl sm:text-4xl font-extrabold text-navy-900">
+        Core Services &amp; Expertise
+      </h2>
+      <p class="mt-3 text-slate-600 text-base sm:text-lg">
+        Structured, accurate, and compliant accounting support tailored for startups, SMEs, and finance teams.
+      </p>
+    </div>
+
+    <div class="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Service 1 -->
+      <div class="card-lift rounded-2xl bg-white border border-slate-200 p-7">
+        <div class="w-12 h-12 rounded-xl bg-navy-900 text-teal-400 flex items-center justify-center text-xl mb-5">
+          <i class="fa-solid fa-file-invoice-dollar"></i>
+        </div>
+        <h3 class="font-display text-lg font-bold text-navy-900">Financial Reporting &amp; Statements</h3>
+        <p class="mt-2.5 text-sm text-slate-600 leading-relaxed">
+          P&amp;L statements, Balance Sheets, Cash Flow statements, and complete IFRS-compliant 5-statement financial packs with detailed notes and automated balance checks.
+        </p>
+      </div>
+
+      <!-- Service 2 -->
+      <div class="card-lift rounded-2xl bg-white border border-slate-200 p-7">
+        <div class="w-12 h-12 rounded-xl bg-navy-900 text-amber-400 flex items-center justify-center text-xl mb-5">
+          <i class="fa-solid fa-scale-balanced"></i>
+        </div>
+        <h3 class="font-display text-lg font-bold text-navy-900">Tax &amp; VAT Consultancy</h3>
+        <p class="mt-2.5 text-sm text-slate-600 leading-relaxed">
+          UAE/GCC input-output VAT analysis and returns, FBR IRIS withholding tax filings, PRA sales tax on services, tax authority response prep, and audit readiness.
+        </p>
+      </div>
+
+      <!-- Service 3 -->
+      <div class="card-lift rounded-2xl bg-white border border-slate-200 p-7">
+        <div class="w-12 h-12 rounded-xl bg-navy-900 text-teal-400 flex items-center justify-center text-xl mb-5">
+          <i class="fa-solid fa-check-double"></i>
+        </div>
+        <h3 class="font-display text-lg font-bold text-navy-900">Accounts Reconciliation &amp; AP/AR</h3>
+        <p class="mt-2.5 text-sm text-slate-600 leading-relaxed">
+          Three-way matching (PO, GRN/Delivery Challan, Invoice), bank and general ledger reconciliations, foreign payable ledgers, and inter-company billing control.
+        </p>
+      </div>
+
+      <!-- Service 4 -->
+      <div class="card-lift rounded-2xl bg-white border border-slate-200 p-7">
+        <div class="w-12 h-12 rounded-xl bg-navy-900 text-amber-400 flex items-center justify-center text-xl mb-5">
+          <i class="fa-solid fa-chart-line"></i>
+        </div>
+        <h3 class="font-display text-lg font-bold text-navy-900">Budgeting &amp; Financial Modeling</h3>
+        <p class="mt-2.5 text-sm text-slate-600 leading-relaxed">
+          Dynamic 5-year financial projections, 12-month cash flow forecasts, operating budget templates, and executive variance analysis models in Excel.
+        </p>
+      </div>
+
+      <!-- Service 5 -->
+      <div class="card-lift rounded-2xl bg-white border border-slate-200 p-7">
+        <div class="w-12 h-12 rounded-xl bg-navy-900 text-teal-400 flex items-center justify-center text-xl mb-5">
+          <i class="fa-solid fa-ship"></i>
+        </div>
+        <h3 class="font-display text-lg font-bold text-navy-900">Trade Finance &amp; Imports</h3>
+        <p class="mt-2.5 text-sm text-slate-600 leading-relaxed">
+          Foreign payment cycles, advance supplier payment tracking, bank contracts and liaison, transit insurance, and customs/Goods Declaration (GD) duty schedules.
+        </p>
+      </div>
+
+      <!-- Service 6 -->
+      <div class="card-lift rounded-2xl bg-white border border-slate-200 p-7">
+        <div class="w-12 h-12 rounded-xl bg-navy-900 text-amber-400 flex items-center justify-center text-xl mb-5">
+          <i class="fa-solid fa-database"></i>
+        </div>
+        <h3 class="font-display text-lg font-bold text-navy-900">ERP &amp; Systems Optimization</h3>
+        <p class="mt-2.5 text-sm text-slate-600 leading-relaxed">
+          ERPNext &amp; SAP Business One operations, ERP software testing and management reporting, digital tax record archiving (Google Drive), and Advanced Excel automation.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FEATURED PORTFOLIO SAMPLES ===================== -->
+  <section id="portfolio" class="py-20 md:py-24 bg-slate-100/80 border-y border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div class="max-w-2xl">
+          <span class="text-xs font-bold uppercase tracking-widest text-teal-700">Work Samples</span>
+          <h2 class="mt-2 font-display text-3xl sm:text-4xl font-extrabold text-navy-900">
+            Featured Portfolio Samples
+          </h2>
+          <p class="mt-3 text-slate-600 text-base sm:text-lg">
+            Click <strong>View Details</strong> on any project to inspect deliverables, Excel logic, and tools used.
+          </p>
+        </div>
+      </div>
+
+      <div class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-7">
+        <!-- Sample 1 -->
+        <article class="card-lift rounded-2xl bg-white border border-slate-200 overflow-hidden flex flex-col">
+          <div class="h-44 bg-gradient-to-br from-navy-900 via-navy-800 to-navy-700 p-6 flex flex-col justify-between relative overflow-hidden">
+            <div class="absolute right-4 bottom-2 text-white/10 text-8xl"><i class="fa-solid fa-table"></i></div>
+            <span class="self-start px-3 py-1 rounded-full bg-teal-500/20 border border-teal-400/30 text-teal-200 text-xs font-semibold">
+              Excel Financial Model
+            </span>
+            <div>
+              <p class="text-xs text-slate-300 uppercase tracking-wider font-semibold">Sample 01</p>
+              <h3 class="font-display text-xl font-bold text-white leading-snug">
+                Complete 5-Statement IFRS Financial Pack
+              </h3>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Full set of IFRS financial statements—Income Statement, Balance Sheet, Cash Flow, Statement of Changes in Equity, and linked Notes—complete with automated balance checks.
+            </p>
+            <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between gap-4">
+              <div class="flex flex-wrap gap-2 text-xs font-medium text-slate-600">
+                <span class="px-2.5 py-1 rounded-lg bg-slate-100">IFRS</span>
+                <span class="px-2.5 py-1 rounded-lg bg-slate-100">Auto-Checks</span>
+              </div>
+              <button onclick="openModal('sample1')" class="shrink-0 px-4 py-2 rounded-xl bg-navy-900 hover:bg-teal-600 text-white text-sm font-semibold transition">
+                View Details
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Sample 2 -->
+        <article class="card-lift rounded-2xl bg-white border border-slate-200 overflow-hidden flex flex-col">
+          <div class="h-44 bg-gradient-to-br from-navy-800 via-teal-900 to-navy-900 p-6 flex flex-col justify-between relative overflow-hidden">
+            <div class="absolute right-4 bottom-2 text-white/10 text-8xl"><i class="fa-solid fa-chart-column"></i></div>
+            <span class="self-start px-3 py-1 rounded-full bg-amber-500/20 border border-amber-400/30 text-amber-200 text-xs font-semibold">
+              Forecasting &amp; Strategy
+            </span>
+            <div>
+              <p class="text-xs text-slate-300 uppercase tracking-wider font-semibold">Sample 02</p>
+              <h3 class="font-display text-xl font-bold text-white leading-snug">
+                5-Year Financial Projection &amp; Cash Flow Model
+              </h3>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Dynamic multi-year forecasting workbook with live formulas, cross-sheet navigation, revenue/cost drivers, working capital schedules, and executive summary dashboards.
+            </p>
+            <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between gap-4">
+              <div class="flex flex-wrap gap-2 text-xs font-medium text-slate-600">
+                <span class="px-2.5 py-1 rounded-lg bg-slate-100">Live Formulas</span>
+                <span class="px-2.5 py-1 rounded-lg bg-slate-100">Cash Flow</span>
+              </div>
+              <button onclick="openModal('sample2')" class="shrink-0 px-4 py-2 rounded-xl bg-navy-900 hover:bg-teal-600 text-white text-sm font-semibold transition">
+                View Details
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Sample 3 -->
+        <article class="card-lift rounded-2xl bg-white border border-slate-200 overflow-hidden flex flex-col">
+          <div class="h-44 bg-gradient-to-br from-navy-900 via-blue-950 to-slate-800 p-6 flex flex-col justify-between relative overflow-hidden">
+            <div class="absolute right-4 bottom-2 text-white/10 text-8xl"><i class="fa-solid fa-file-shield"></i></div>
+            <span class="self-start px-3 py-1 rounded-full bg-teal-500/20 border border-teal-400/30 text-teal-200 text-xs font-semibold">
+              Tax &amp; VAT Compliance
+            </span>
+            <div>
+              <p class="text-xs text-slate-300 uppercase tracking-wider font-semibold">Sample 03</p>
+              <h3 class="font-display text-xl font-bold text-white leading-snug">
+                UAE/GCC VAT Reconciliation &amp; Return Working Paper
+              </h3>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Structured input vs. output VAT reconciliation schedule separating standard-rated, zero-rated, and exempt supplies with audit-trail linking for seamless tax filings.
+            </p>
+            <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between gap-4">
+              <div class="flex flex-wrap gap-2 text-xs font-medium text-slate-600">
+                <span class="px-2.5 py-1 rounded-lg bg-slate-100">UAE/GCC VAT</span>
+                <span class="px-2.5 py-1 rounded-lg bg-slate-100">Audit Trail</span>
+              </div>
+              <button onclick="openModal('sample3')" class="shrink-0 px-4 py-2 rounded-xl bg-navy-900 hover:bg-teal-600 text-white text-sm font-semibold transition">
+                View Details
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Sample 4 -->
+        <article class="card-lift rounded-2xl bg-white border border-slate-200 overflow-hidden flex flex-col">
+          <div class="h-44 bg-gradient-to-br from-slate-900 via-navy-800 to-amber-950 p-6 flex flex-col justify-between relative overflow-hidden">
+            <div class="absolute right-4 bottom-2 text-white/10 text-8xl"><i class="fa-solid fa-clipboard-check"></i></div>
+            <span class="self-start px-3 py-1 rounded-full bg-amber-500/20 border border-amber-400/30 text-amber-200 text-xs font-semibold">
+              AP Controls &amp; WHT
+            </span>
+            <div>
+              <p class="text-xs text-slate-300 uppercase tracking-wider font-semibold">Sample 04</p>
+              <h3 class="font-display text-xl font-bold text-white leading-snug">
+                Three-Way Matching &amp; FBR/PRA WHT Register
+              </h3>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Vendor payment audit control sheet matching POs, GRNs, and invoices alongside automated FBR Income Withholding Tax and PRA Sales Tax on Services deduction calculations.
+            </p>
+            <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between gap-4">
+              <div class="flex flex-wrap gap-2 text-xs font-medium text-slate-600">
+                <span class="px-2.5 py-1 rounded-lg bg-slate-100">FBR / PRA</span>
+                <span class="px-2.5 py-1 rounded-lg bg-slate-100">3-Way Match</span>
+              </div>
+              <button onclick="openModal('sample4')" class="shrink-0 px-4 py-2 rounded-xl bg-navy-900 hover:bg-teal-600 text-white text-sm font-semibold transition">
+                View Details
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROFESSIONAL EXPERIENCE TIMELINE ===================== -->
+  <section id="experience" class="py-20 md:py-24 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-2xl">
+      <span class="text-xs font-bold uppercase tracking-widest text-teal-700">Career Track</span>
+      <h2 class="mt-2 font-display text-3xl sm:text-4xl font-extrabold text-navy-900">
+        Professional Experience
+      </h2>
+      <p class="mt-3 text-slate-600 text-base sm:text-lg">
+        Over 7 years of progressive accounting, financial reporting, trade finance, and tax compliance experience.
+      </p>
+    </div>
+
+    <div class="mt-12 relative border-l-2 border-slate-200 ml-3 sm:ml-4 space-y-10">
+      <!-- Role 1 -->
+      <div class="relative pl-8 sm:pl-10">
+        <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-teal-600 ring-4 ring-slate-50"></span>
+        <div class="rounded-2xl bg-white border border-slate-200 p-6 shadow-sm">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div>
+              <h3 class="font-display text-lg font-bold text-navy-900">Officer Accounts &amp; Finance</h3>
+              <p class="text-sm font-semibold text-teal-700">Punjab Healthcare Commission &bull; Lahore, Pakistan</p>
+            </div>
+            <span class="self-start sm:self-auto px-3 py-1 rounded-full bg-teal-50 text-teal-800 text-xs font-semibold">
+              June 2026 – Present
+            </span>
+          </div>
+          <p class="mt-3 text-sm text-slate-600 leading-relaxed">
+            Managed international trade finance &amp; import cycles, foreign payable ledgers, FBR IRIS withholding tax filings, quarterly/half-yearly/annual financial statements, customs/GD duties, and ERPNext &amp; SAP Business One testing &amp; reporting to the CFO and Board.
+          </p>
+        </div>
+      </div>
+
+      <!-- Role 2 -->
+      <div class="relative pl-8 sm:pl-10">
+        <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-navy-700 ring-4 ring-slate-50"></span>
+        <div class="rounded-2xl bg-white border border-slate-200 p-6 shadow-sm">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div>
+              <h3 class="font-display text-lg font-bold text-navy-900">Assistant Manager Accounts</h3>
+              <p class="text-sm font-semibold text-navy-700">Radiant Medical Private Limited &bull; Lahore, Pakistan</p>
+            </div>
+            <span class="self-start sm:self-auto px-3 py-1 rounded-full bg-slate-100 text-slate-700 text-xs font-semibold">
+              Sept 2024 – June 2026
+            </span>
+          </div>
+          <p class="mt-3 text-sm text-slate-600 leading-relaxed">
+            Managed international trade finance &amp; import cycles, foreign payable ledgers, FBR IRIS withholding tax filings, quarterly/half-yearly/annual financial statements, customs/GD duties, and ERP systems testing &amp; reporting to the CFO and Board.
+          </p>
+        </div>
+      </div>
+
+      <!-- Role 3 -->
+      <div class="relative pl-8 sm:pl-10">
+        <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-amber-500 ring-4 ring-slate-50"></span>
+        <div class="rounded-2xl bg-white border border-slate-200 p-6 shadow-sm">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div>
+              <h3 class="font-display text-lg font-bold text-navy-900">VAT Consultant (Remote)</h3>
+              <p class="text-sm font-semibold text-amber-700">SIPRA International Marketing &bull; Dubai, UAE</p>
+            </div>
+            <span class="self-start sm:self-auto px-3 py-1 rounded-full bg-slate-100 text-slate-700 text-xs font-semibold">
+              Mar 2023 – Sept 2024
+            </span>
+          </div>
+          <p class="mt-3 text-sm text-slate-600 leading-relaxed">
+            Conducted input/output VAT analysis, filed monthly and annual sales tax returns, responded to tax authority inquiries, standardized digital audit records via Google Drive, and trained management and accounts teams on VAT compliance.
+          </p>
+        </div>
+      </div>
+
+      <!-- Role 4 -->
+      <div class="relative pl-8 sm:pl-10">
+        <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-navy-900 ring-4 ring-slate-50"></span>
+        <div class="rounded-2xl bg-white border border-slate-200 p-6 shadow-sm">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div>
+              <h3 class="font-display text-lg font-bold text-navy-900">Assistant Manager Finance / Finance Executive / Finance Officer</h3>
+              <p class="text-sm font-semibold text-slate-700">COCO Traders Private Limited &bull; Lahore, Pakistan</p>
+            </div>
+            <span class="self-start sm:self-auto px-3 py-1 rounded-full bg-slate-100 text-slate-700 text-xs font-semibold">
+              Feb 2020 – Sept 2023
+            </span>
+          </div>
+          <p class="mt-3 text-sm text-slate-600 leading-relaxed">
+            Progressed through three roles over 3.5+ years: prepared P&amp;L statements, Balance Sheets, organizational budgets, and cash flow reports; managed full-cycle AP/AR, monthly reconciliations, general ledger &amp; trial balance, inter-company billing, and audit support.
+          </p>
+        </div>
+      </div>
+
+      <!-- Role 5 -->
+      <div class="relative pl-8 sm:pl-10">
+        <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-slate-400 ring-4 ring-slate-50"></span>
+        <div class="rounded-2xl bg-white border border-slate-200 p-6 shadow-sm">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div>
+              <h3 class="font-display text-lg font-bold text-navy-900">Accounts Trainee (Internship)</h3>
+              <p class="text-sm font-semibold text-slate-600">SR Foods Private Limited &bull; Lahore, Pakistan</p>
+            </div>
+            <span class="self-start sm:self-auto px-3 py-1 rounded-full bg-slate-100 text-slate-700 text-xs font-semibold">
+              Dec 2019 – Feb 2020
+            </span>
+          </div>
+          <p class="mt-3 text-sm text-slate-600 leading-relaxed">
+            Assisted with foundational bookkeeping, personal and business tax return preparation, client coordination, and administrative documentation.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== EDUCATION, CERTIFICATIONS & SKILLS ===================== -->
+  <section id="credentials" class="py-20 md:py-24 bg-slate-100/80 border-t border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-teal-700">Qualifications</span>
+        <h2 class="mt-2 font-display text-3xl sm:text-4xl font-extrabold text-navy-900">
+          Education, Certifications &amp; Languages
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-7">
+        <!-- Education -->
+        <div class="rounded-2xl bg-white border border-slate-200 p-7">
+          <div class="flex items-center gap-3 mb-5">
+            <div class="w-10 h-10 rounded-xl bg-teal-50 text-teal-700 flex items-center justify-center">
+              <i class="fa-solid fa-graduation-cap text-lg"></i>
+            </div>
+            <h3 class="font-display text-xl font-bold text-navy-900">Education</h3>
+          </div>
+          <ul class="space-y-5 text-sm">
+            <li class="border-l-2 border-teal-500 pl-4">
+              <p class="font-bold text-navy-900">ACCA Finalist (10/13 papers cleared)</p>
+              <p class="text-slate-500 mt-0.5">In Progress</p>
+            </li>
+            <li class="border-l-2 border-navy-700 pl-4">
+              <p class="font-bold text-navy-900">Master in Business Administration (MBA)</p>
+              <p class="text-slate-600 mt-0.5">National College of Business Administration and Economics</p>
+              <p class="text-slate-400 text-xs mt-0.5">2021 – 2022</p>
+            </li>
+            <li class="border-l-2 border-slate-300 pl-4">
+              <p class="font-bold text-navy-900">BS Accounting &amp; Finance (Hons.)</p>
+              <p class="text-slate-600 mt-0.5">The University of Lahore, Pakistan</p>
+              <p class="text-slate-400 text-xs mt-0.5">2015 – 2020</p>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Certifications -->
+        <div class="rounded-2xl bg-white border border-slate-200 p-7">
+          <div class="flex items-center gap-3 mb-5">
+            <div class="w-10 h-10 rounded-xl bg-amber-50 text-amber-700 flex items-center justify-center">
+              <i class="fa-solid fa-certificate text-lg"></i>
+            </div>
+            <h3 class="font-display text-xl font-bold text-navy-900">Certifications &amp; Training</h3>
+          </div>
+          <ul class="space-y-4 text-sm">
+            <li class="flex items-start gap-3">
+              <i class="fa-solid fa-award text-amber-500 mt-1"></i>
+              <div>
+                <p class="font-bold text-navy-900">SAP Business One</p>
+                <p class="text-slate-500 text-xs">Pakistan National Youth (Aug – Oct 2022)</p>
+              </div>
+            </li>
+            <li class="flex items-start gap-3">
+              <i class="fa-solid fa-award text-amber-500 mt-1"></i>
+              <div>
+                <p class="font-bold text-navy-900">SAP Financial Accounting End User</p>
+                <p class="text-slate-500 text-xs">ZIN Aisle (Mar – Jul 2019)</p>
+              </div>
+            </li>
+            <li class="flex items-start gap-3">
+              <i class="fa-solid fa-award text-amber-500 mt-1"></i>
+              <div>
+                <p class="font-bold text-navy-900">Export Management Training</p>
+                <p class="text-slate-500 text-xs">Lahore Chamber of Commerce &amp; Industries (Nov 2019)</p>
+              </div>
+            </li>
+            <li class="flex items-start gap-3">
+              <i class="fa-solid fa-award text-amber-500 mt-1"></i>
+              <div>
+                <p class="font-bold text-navy-900">Search Engine Optimization</p>
+                <p class="text-slate-500 text-xs">Corvit Networks (Oct – Nov 2016)</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Languages & Technical Stack -->
+        <div class="rounded-2xl bg-white border border-slate-200 p-7 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-3 mb-5">
+              <div class="w-10 h-10 rounded-xl bg-navy-900 text-white flex items-center justify-center">
+                <i class="fa-solid fa-language text-lg"></i>
+              </div>
+              <h3 class="font-display text-xl font-bold text-navy-900">Languages</h3>
+            </div>
+            <div class="space-y-4 text-sm">
+              <div>
+                <div class="flex justify-between font-semibold text-navy-900 mb-1.5">
+                  <span>English</span>
+                  <span class="text-teal-700">Professional Proficiency</span>
+                </div>
+                <div class="w-full h-2 rounded-full bg-slate-100 overflow-hidden">
+                  <div class="h-full w-[92%] bg-teal-600 rounded-full"></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between font-semibold text-navy-900 mb-1.5">
+                  <span>Urdu</span>
+                  <span class="text-navy-700">Native Speaker</span>
+                </div>
+                <div class="w-full h-2 rounded-full bg-slate-100 overflow-hidden">
+                  <div class="h-full w-full bg-navy-800 rounded-full"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-8 pt-6 border-t border-slate-100">
+            <p class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-3">Key Tools</p>
+            <div class="flex flex-wrap gap-2 text-xs font-semibold text-navy-900">
+              <span class="px-3 py-1.5 rounded-lg bg-slate-100">ERPNext</span>
+              <span class="px-3 py-1.5 rounded-lg bg-slate-100">SAP Business One</span>
+              <span class="px-3 py-1.5 rounded-lg bg-slate-100">Advanced Excel</span>
+              <span class="px-3 py-1.5 rounded-lg bg-slate-100">FBR IRIS</span>
+              <span class="px-3 py-1.5 rounded-lg bg-slate-100">PRA Portal</span>
+              <span class="px-3 py-1.5 rounded-lg bg-slate-100">MS Office Suite</span>
+              <span class="px-3 py-1.5 rounded-lg bg-slate-100">Google Drive</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT SECTION ===================== -->
+  <section id="contact" class="py-20 md:py-24 bg-navy-900 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        <!-- Contact Info -->
+        <div class="lg:col-span-5">
+          <span class="text-xs font-bold uppercase tracking-widest text-teal-400">Get In Touch</span>
+          <h2 class="mt-2 font-display text-3xl sm:text-4xl font-extrabold text-white">
+            Let's Work Together
+          </h2>
+          <p class="mt-4 text-slate-300 leading-relaxed">
+            Looking for clean financial statements, reliable monthly reconciliations, UAE/GCC VAT support, or a custom Excel model? Send a message and I will respond promptly.
+          </p>
+
+          <div class="mt-8 space-y-4">
+            <!-- Location -->
+            <div class="flex items-center gap-4 p-4 rounded-2xl bg-white/5 border border-white/10">
+              <div class="w-11 h-11 rounded-xl bg-teal-500/20 text-teal-300 flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div>
+                <p class="text-xs text-slate-400 font-medium">Location</p>
+                <p class="text-sm font-semibold text-white">Lahore, Pakistan (Remote Worldwide)</p>
+              </div>
+            </div>
+
+            <!-- Email with Copy Button -->
+            <div class="flex items-center justify-between gap-3 p-4 rounded-2xl bg-white/5 border border-white/10">
+              <div class="flex items-center gap-4 min-w-0">
+                <div class="w-11 h-11 rounded-xl bg-teal-500/20 text-teal-300 flex items-center justify-center shrink-0">
+                  <i class="fa-solid fa-envelope"></i>
+                </div>
+                <div class="min-w-0">
+                  <p class="text-xs text-slate-400 font-medium">Email</p>
+                  <p id="email-text" class="text-sm font-semibold text-white truncate">salman.ehsan7758@gmail.com</p>
+                </div>
+              </div>
+              <button onclick="copyEmail()" id="copy-btn" class="shrink-0 px-3 py-2 rounded-lg bg-white/10 hover:bg-teal-600 text-xs font-semibold text-white transition">
+                Copy
+              </button>
+            </div>
+
+            <!-- Phone / WhatsApp -->
+            <a href="tel:+923231480085" class="flex items-center gap-4 p-4 rounded-2xl bg-white/5 border border-white/10 hover:border-teal-400/50 transition">
+              <div class="w-11 h-11 rounded-xl bg-amber-500/20 text-amber-300 flex items-center justify-center shrink-0">
+                <i class="fa-brands fa-whatsapp text-lg"></i>
+              </div>
+              <div>
+                <p class="text-xs text-slate-400 font-medium">Phone / WhatsApp</p>
+                <p class="text-sm font-semibold text-white">+92-323-1480085</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="lg:col-span-7">
+          <div class="rounded-2xl bg-white text-slate-900 p-6 sm:p-8 shadow-2xl">
+            <h3 class="font-display text-xl font-bold text-navy-900 mb-1">Send a Project Inquiry</h3>
+            <p class="text-sm text-slate-500 mb-6">Tell me briefly about your accounting, tax, or modeling needs.</p>
+
+            <form id="contact-form" class="space-y-4">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="name" class="block text-xs font-semibold text-slate-700 mb-1.5">Your Name</label>
+                  <input id="name" type="text" required placeholder="e.g., Ahmed Raza" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-teal-500 text-sm" />
+                </div>
+                <div>
+                  <label for="email" class="block text-xs font-semibold text-slate-700 mb-1.5">Email Address</label>
+                  <input id="email" type="email" required placeholder="you@company.com" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-teal-500 text-sm" />
+                </div>
+              </div>
+              <div>
+                <label for="service" class="block text-xs font-semibold text-slate-700 mb-1.5">Service Needed</label>
+                <select id="service" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-teal-500 text-sm bg-white">
+                  <option>Financial Reporting &amp; IFRS Statements</option>
+                  <option>Tax &amp; VAT Consultancy (UAE / FBR / PRA)</option>
+                  <option>Reconciliations &amp; AP/AR Controls</option>
+                  <option>Budgeting &amp; 5-Year Financial Modeling</option>
+                  <option>Trade Finance &amp; Import Documentation</option>
+                  <option>ERPNext / SAP Business One / Excel Automation</option>
+                </select>
+              </div>
+              <div>
+                <label for="message" class="block text-xs font-semibold text-slate-700 mb-1.5">Project Details</label>
+                <textarea id="message" rows="4" required placeholder="Share your timeline, scope, or questions..." class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-teal-500 text-sm resize-none"></textarea>
+              </div>
+              <button type="submit" class="w-full py-3.5 rounded-xl bg-navy-900 hover:bg-teal-600 text-white font-semibold text-sm shadow-md transition flex items-center justify-center gap-2">
+                <i class="fa-solid fa-paper-plane"></i>
+                Send Inquiry
+              </button>
+            </form>
+
+            <!-- Inline Confirmation Message (No alert()) -->
+            <div id="form-success" class="hidden mt-5 p-4 rounded-xl bg-teal-50 border border-teal-200 text-teal-900 text-sm flex items-start gap-3">
+              <i class="fa-solid fa-circle-check text-teal-600 text-lg mt-0.5"></i>
+              <div>
+                <p class="font-bold">Message received!</p>
+                <p class="text-teal-800 mt-0.5">Thank you for reaching out. For immediate contact, feel free to email <strong>salman.ehsan7758@gmail.com</strong> or message on WhatsApp.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <footer class="mt-16 pt-8 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+        <p>&copy; <span id="year"></span> Muhammad Salman Ehsan Khan. All rights reserved.</p>
+        <p>MBA &bull; ACCA Finalist (10/13 Papers) &bull; Accounting &amp; Finance Portfolio</p>
+      </footer>
+    </div>
+  </section>
+
+  <!-- ===================== PORTFOLIO DETAIL MODAL ===================== -->
+  <div id="sample-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-navy-950/75 backdrop-blur-sm">
+    <div class="modal-enter relative w-full max-w-xl rounded-2xl bg-white text-slate-900 shadow-2xl overflow-hidden border border-slate-200">
+      <div class="bg-navy-900 px-6 py-5 flex items-start justify-between gap-4">
+        <div>
+          <span id="modal-tag" class="inline-block px-2.5 py-0.5 rounded-full bg-teal-500/20 text-teal-300 text-xs font-semibold mb-1.5">Tag</span>
+          <h3 id="modal-title" class="font-display text-lg sm:text-xl font-bold text-white leading-snug">Title</h3>
+        </div>
+        <button onclick="closeModal()" aria-label="Close Modal" class="p-2 rounded-lg text-slate-400 hover:text-white hover:bg-white/10 transition">
+          <i class="fa-solid fa-xmark text-lg"></i>
+        </button>
+      </div>
+      <div class="p-6 space-y-5">
+        <p id="modal-desc" class="text-sm text-slate-600 leading-relaxed"></p>
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-2.5">Key Deliverables &amp; Highlights</h4>
+          <ul id="modal-features" class="space-y-2 text-sm text-slate-700"></ul>
+        </div>
+        <div class="pt-4 border-t border-slate-100 flex items-center justify-between gap-4">
+          <div id="modal-tools" class="flex flex-wrap gap-2 text-xs font-semibold text-navy-900"></div>
+          <button onclick="closeModal()" class="px-5 py-2.5 rounded-xl bg-navy-900 hover:bg-teal-600 text-white text-sm font-semibold transition shrink-0">
+            Close
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== SCRIPTS ===================== -->
+  <script>
+    // Set current year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile Menu Toggle
+    const mobileBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // Portfolio Samples Data for Modal
+    const samplesData = {
+      sample1: {
+        tag: 'Sample 01 • Excel Model',
+        title: 'Complete 5-Statement IFRS Financial Pack',
+        desc: 'An integrated Excel reporting workbook structured for quarterly and annual financial closes, complete with cross-linked supporting notes and automated balance check indicators.',
+        features: [
+          'Income Statement (P&L), Balance Sheet, and Cash Flow Statement',
+          'Statement of Changes in Equity & Detailed Financial Notes',
+          'Automated Balance Check formulas flagging any discrepancy instantly',
+          'Clean print-ready formatting for CFO, Board, and auditor review'
+        ],
+        tools: ['Advanced Excel', 'IFRS Standards', 'Financial Notes']
+      },
+      sample2: {
+        tag: 'Sample 02 • Forecasting',
+        title: '5-Year Financial Projection & Cash Flow Model',
+        desc: 'A forward-looking 5-year business projection model built with live formulas, dynamic assumptions, and easy cross-sheet navigation for strategic planning and investor discussions.',
+        features: [
+          'Centralized Assumptions & Revenue/Cost Driver sheet',
+          'Projected P&L, Balance Sheet, and 5-Year Cash Flow Forecast',
+          'Cross-sheet navigation links for fast executive review',
+          'Zero hardcoded totals—all outputs update automatically'
+        ],
+        tools: ['Excel Modeling', 'Cash Flow', 'Variance Analysis']
+      },
+      sample3: {
+        tag: 'Sample 03 • Tax & VAT',
+        title: 'UAE/GCC VAT Reconciliation & Return Working Paper',
+        desc: 'A structured VAT working paper built to streamline monthly/quarterly tax filings, reconcile input and output tax, and maintain complete audit readiness.',
+        features: [
+          'Input vs. Output VAT summary matching GL control accounts',
+          'Clear breakdown of standard-rated, zero-rated, and exempt items',
+          'Structured digital filing checklist (Google Drive audit trail)',
+          'Reduces manual filing errors and speeds up authority inquiries'
+        ],
+        tools: ['UAE/GCC VAT', 'Excel', 'Audit Readiness']
+      },
+      sample4: {
+        tag: 'Sample 04 • AP Controls & WHT',
+        title: 'Three-Way Matching & FBR/PRA WHT Register',
+        desc: 'An accounts payable verification and statutory tax register designed to enforce payment controls and calculate withholding tax deductions accurately before disbursement.',
+        features: [
+          'Three-way match verification (PO, GRN/Delivery Challan, Invoice)',
+          'Automated FBR Income Withholding Tax (WHT) calculation columns',
+          'PRA Sales Tax on Services deduction tracking',
+          'Ready-to-reconcile payment register for internal/external audits'
+        ],
+        tools: ['FBR IRIS', 'PRA Compliance', 'AP Controls']
+      }
+    };
+
+    const modal = document.getElementById('sample-modal');
+    function openModal(id) {
+      const data = samplesData[id];
+      if (!data) return;
+      document.getElementById('modal-tag').textContent = data.tag;
+      document.getElementById('modal-title').textContent = data.title;
+      document.getElementById('modal-desc').textContent = data.desc;
+
+      const featList = document.getElementById('modal-features');
+      featList.innerHTML = data.features.map(f =>
+        `<li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-teal-600 mt-1 shrink-0"></i><span>${f}</span></li>`
+      ).join('');
+
+      const toolsWrap = document.getElementById('modal-tools');
+      toolsWrap.innerHTML = data.tools.map(t =>
+        `<span class="px-2.5 py-1 rounded-lg bg-slate-100">${t}</span>`
+      ).join('');
+
+      modal.classList.remove('hidden');
+      document.body.classList.add('overflow-hidden');
+    }
+
+    function closeModal() {
+      modal.classList.add('hidden');
+      document.body.classList.remove('overflow-hidden');
+    }
+
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeModal();
+    });
+
+    // Copy Email Helper (uses execCommand for iFrame compatibility)
+    function copyEmail() {
+      const email = 'salman.ehsan7758@gmail.com';
+      const tempInput = document.createElement('input');
+      tempInput.value = email;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      document.execCommand('copy');
+      document.body.removeChild(tempInput);
+
+      const btn = document.getElementById('copy-btn');
+      const originalText = btn.textContent;
+      btn.textContent = 'Copied!';
+      btn.classList.add('bg-teal-600');
+      setTimeout(() => {
+        btn.textContent = originalText;
+        btn.classList.remove('bg-teal-600');
+      }, 2000);
+    }
+
+    // Contact Form Submission Feedback (No alert())
+    document.getElementById('contact-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      document.getElementById('form-success').classList.remove('hidden');
+      this.reset();
+    });
+  </script>
+</body>
+</html>
